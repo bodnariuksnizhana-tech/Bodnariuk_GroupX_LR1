@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форми — Медовий Донат</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Хедер -->
+    <header>
+        <h1>Медовий Донат</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="news.html">Новини</a></li>
+                <li><a href="cart.html">Кошик</a></li>
+                <li><a href="forms.html">Форми</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Авторизація -->
+        <section>
+            <h2>Авторизація</h2>
+            <form>
+                <label for="login-email">Електронна пошта:</label>
+                <input type="email" id="login-email" name="email" placeholder="you@example.com" required>
+
+                <label for="login-pass">Пароль:</label>
+                <input type="password" id="login-pass" name="password" placeholder="мін. 6 символів" required
+                    minlength="6">
+
+                <div class="buttons">
+                    <button type="reset">Очистити</button>
+                    <button type="submit">Увійти</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Реєстрація -->
+        <section>
+            <h2>Реєстрація</h2>
+            <form>
+                <label for="reg-email">Електронна пошта:</label>
+                <input type="email" id="reg-email" name="email" required>
+
+                <label for="reg-pass">Пароль:</label>
+                <input type="password" id="reg-pass" name="password" required minlength="6">
+
+                <label for="reg-pass2">Повторіть пароль:</label>
+                <input type="password" id="reg-pass2" name="password2" required minlength="6">
+
+                <div class="buttons">
+                    <button type="reset">Очистити</button>
+                    <button type="submit">Зареєструватися</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Опитувальник -->
+        <section>
+            <h2>Опитувальник</h2>
+            <form>
+                <!-- Логін -->
+                <label for="user-login">Логін:</label>
+                <input type="text" id="user-login" name="login" placeholder="Ваш логін" required>
+
+                <!-- Email -->
+                <label for="user-email">Електронна пошта:</label>
+                <input type="email" id="user-email" name="email" placeholder="you@example.com" required>
+
+                <!-- Текстовий відгук -->
+                <label for="user-feedback">Ваш відгук:</label>
+                <textarea id="user-feedback" name="feedback" placeholder="Напишіть ваші враження..."></textarea>
+
+                <!-- Випадаючий список -->
+                <label for="flavor">Улюблений смак:</label>
+                <select id="flavor" name="flavor">
+                    <option value="choco" selected>Шоколадний</option>
+                    <option value="strawberry">Полуничний</option>
+                    <option value="raspberry">Малиновий</option>
+                    <option value="peach">Персиковий</option>
+                </select>
+
+                <!-- Перемикачі -->
+                <fieldset>
+                    <legend>Оцінка смаку:</legend>
+                    <label><input type="radio" name="rating" value="5"> Дуже смачно</label>
+                    <label><input type="radio" name="rating" value="3"> Непогано</label>
+                    <label><input type="radio" name="rating" value="1"> Не сподобалось</label>
+                </fieldset>
+
+                <!-- Прапорці -->
+                <fieldset>
+                    <legend>Ваші уподобання:</legend>
+                    <label><input type="checkbox" name="options" value="glutenfree"> Без глютену</label>
+                    <label><input type="checkbox" name="options" value="sugarfree"> Без цукру</label>
+                    <label><input type="checkbox" name="options" value="vegan"> Веганські</label>
+                </fieldset>
+
+                <!-- Кнопки -->
+                <div class="buttons">
+                    <button type="reset">Очистити</button>
+                    <button type="submit">Відправити</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Медовий Донат</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #fff7e6;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #ff9933;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cc6600;
+}
+.banner.img {
+    width: 100%;
+    /* банер розтягнеться на всю ширину */
+    max-height: 300px;
+    /* обмеження висоти, щоб не був занадто великий */
+    object-fit: cover;
+    /* обрізає картинку рівномірно */
+    display: block;
+    margin: 0 auto;
+}

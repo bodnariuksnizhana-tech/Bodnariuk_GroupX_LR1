@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медовий Донат</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Хедер -->
+    <header>
+        <h1>Медовий Донат</h1>
+        <nav>
+            <ul>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#news">Новини</a></li>
+                <li><a href="#cart">Кошик</a></li>
+                <li><a href="#forms">Форми</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+        <form>
+            <input type="search" placeholder="Пошук пончиків..." aria-label="Пошук">
+            <button type="submit">🔍</button>
+        </form>
+    </header>
+
+    <!-- Банер -->
+    <section class="banner">
+        <img src="img/banner.jpg" alt="Пончики Медовий Донат" width="100%">
+        <h2>Найсмачніші пончики для тебе!</h2>
+        <p>Обирай свій смак: шоколадний, полуничний, малиновий чи персиковий </p>
+    </section>
+
+    <!-- Каталог -->
+    <section id="catalog">
+        <h2>Наші пончики</h2>
+        <div class="cards">
+            <article class="card">
+                <img src="img/choco.jpg" alt="Шоколадний пончик">
+                <h3>Шоколадний</h3>
+                <p>Склад: борошно, какао, мед, глазур</p>
+                <p>Ціна: 40 грн</p>
+                <button>Додати в кошик</button>
+            </article>
+            <article class="card">
+                <img src="img/strawberry.jpg" alt="Полуничний пончик">
+                <h3>Полуничний</h3>
+                <p>Склад: борошно, полуниця, мед, глазур</p>
+                <p>Ціна: 42 грн</p>
+                <button>Додати в кошик</button>
+            </article>
+            <article class="card">
+                <img src="img/raspberry.jpg" alt="Малиновий пончик">
+                <h3>Малиновий</h3>
+                <p>Склад: борошно, малина, мед, глазур</p>
+                <p>Ціна: 45 грн</p>
+                <button>Додати в кошик</button>
+            </article>
+            <article class="card">
+                <img src="img/peach.jpg" alt="Персиковий пончик">
+                <h3>Персиковий</h3>
+                <p>Склад: борошно, персик, мед, глазур</p>
+                <p>Ціна: 47 грн</p>
+                <button>Додати в кошик</button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Новини -->
+    <section id="news">
+        <h2>Новини</h2>
+        <article>
+            <h3>Нова партія медових донатів!</h3>
+            <p>Свіжі пончики вже в наявності. Замовляйте зараз!</p>
+        </article>
+        <article>
+            <h3>Акція “3+1”</h3>
+            <p>Купи три пончики — отримай четвертий у подарунок.</p>
+        </article>
+    </section>
+
+    <!-- Кошик -->
+    <section id="cart">
+        <h2>Ваш кошик</h2>
+        <p>Тут відображатимуться вибрані вами пончики.</p>
+        <button>Оформити замовлення</button>
+    </section>
+
+    <!-- Форми -->
+    <section id="forms">
+        <h2>Авторизація</h2>
+        <form>
+            <label>Електронна пошта:
+                <input type="email" placeholder="you@example.com" required>
+            </label>
+            <label>Пароль:
+                <input type="password" placeholder="мін. 6 символів" required minlength="6">
+            </label>
+            <button type="reset">Очистити</button>
+            <button type="submit">Увійти</button>
+        </form>
+
+        <h2>Реєстрація</h2>
+        <form>
+            <label>Електронна пошта:
+                <input type="email" required>
+            </label>
+            <label>Пароль:
+                <input type="password" required minlength="6">
+            </label>
+            <label>Повторіть пароль:
+                <input type="password" required minlength="6">
+            </label>
+            <button type="reset">Очистити</button>
+            <button type="submit">Зареєструватися</button>
+        </form>
+
+        <h2>Опитувальник</h2>
+        <form>
+            <label>Логін:
+                <input type="text" placeholder="Ваш логін" required>
+            </label>
+            <label>Електронна пошта:
+                <input type="email" required>
+            </label>
+            <label>Ваш відгук:
+                <textarea placeholder="Напишіть ваші враження..."></textarea>
+            </label>
+            <label>Улюблений смак:
+                <select name="flavor">
+                    <option value="choco" selected>Шоколадний</option>
+                    <option value="strawberry">Полуничний</option>
+                    <option value="raspberry">Малиновий</option>
+                    <option value="peach">Персиковий</option>
+                </select>
+            </label>
+            <fieldset>
+                <legend>Оцінка смаку:</legend>
+                <label><input type="radio" name="rating" value="5"> Дуже смачно</label>
+                <label><input type="radio" name="rating" value="3"> Непогано</label>
+                <label><input type="radio" name="rating" value="1"> Не сподобалось</label>
+            </fieldset>
+            <fieldset>
+                <legend>Ваші уподобання:</legend>
+                <label><input type="checkbox" name="options" value="glutenfree"> Без глютену</label>
+                <label><input type="checkbox" name="options" value="sugarfree"> Без цукру</label>
+            </fieldset>
+            <button type="reset">Очистити</button>
+            <button type="submit">Відправити</button>
+        </form>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contact">
+        <h2>Зворотній зв'язок</h2>
+        <p>Email: medovyi@donat.ua | Тел: +380 23 000 00 00</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Медовий Донат. Всі права захищені.</p>
+    </footer>
+</body>
+
+</html>
